@@ -1,3 +1,4 @@
+- des gens font le projet ensemble / du sport et poste une annonce
 - bienvenue à VOlontaire
 
 - pour ajouter des annonces de volontaires
